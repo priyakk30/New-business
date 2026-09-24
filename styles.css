@@ -1,0 +1,11 @@
+
+ #side-menu {
+                right: -300px;
+                transition: right 0.3s ease;
+                width: 280px;
+                z-index: 1050;
+            }
+     
+  #side-menu.active {
+                right: 0 !important;
+            }
