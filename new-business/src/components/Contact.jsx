@@ -27,6 +27,11 @@ function Contact() {
           name="_subject"
           value="New Business - New Contact Message"
         />
+        <input
+          type="hidden"
+          name="_next"
+          value="https://new-business-neon.vercel.app/success.html" 
+        />
 
         <label htmlFor="name">Enter your name:</label>
         <input
